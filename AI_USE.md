@@ -1,0 +1,6 @@
+I used ChatGPT and Lovable AI to transform my original Python Trotro Fare Estimator into a functional website. I first used ChatGPT to help me generate and organise the prompts that I would provide to Lovable AI. My first prompt requested a simple, modern and user-friendly website that included passenger information, distance-based fare calculations, peak-time charges, student discounts and a final fare receipt.
+
+My second prompt provided further clarification on the fare calculation rules to ensure that the website followed the logic of my original Python program. It specified an additional GH₵5 charge during peak time and a 50% student discount, regardless of whether it was peak time or not. This helped ensure that the website calculated fares according to the requirements of my original program.
+
+In addition to the features I requested, Lovable AI introduced other features such as input validation, a reset button and a responsive interface. These additions helped improve the website's usability and made it easier for passengers to enter their details, calculate fares and view the final fare breakdown. Overall, ChatGPT helped me develop the prompts, while Lovable AI used those prompts to transform my Python program into a website.
+
